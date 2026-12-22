@@ -39,17 +39,17 @@ jobs:
     strategy:
       matrix:
         os: [ windows-latest, ubuntu-latest, macos-latest ]
-        java: [ 11, 17, 19, 21 ]
+        java: [17, 19, 21]
         distribution: [ 'temurin' ]
         include:
           - os: windows-latest
-            java: '8'
+            java: '17'
             distribution: 'zulu'
           - os: ubuntu-latest
-            java: '8'
+            java: '17'
             distribution: 'zulu'
           - os: macos-latest
-            java: '8'
+            java: '17'
             distribution: 'zulu'
 
     steps:
