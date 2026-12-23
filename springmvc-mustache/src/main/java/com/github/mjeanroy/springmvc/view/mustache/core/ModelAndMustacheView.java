@@ -128,8 +128,7 @@ public class ModelAndMustacheView extends ModelAndView {
 	@SuppressWarnings("unchecked")
 	public Map<String, String> getPartials() {
 		final View view = this.getView();
-		if (view instanceof MustacheView) {
-			MustacheView mustacheView = (MustacheView) view;
+		if (view instanceof MustacheView mustacheView) {
 			return mustacheView.getAliases();
 		}
 		else {
@@ -163,9 +162,7 @@ public class ModelAndMustacheView extends ModelAndView {
 		notNull(name, "Partials path must be defined");
 
 		View view = this.getView();
-		if (view instanceof MustacheView) {
-			// First try to not pollute view model object
-			final MustacheView mustacheView = (MustacheView) view;
+		if (view instanceof MustacheView mustacheView) {
 			mustacheView.addAlias(key, name);
 		}
 		else {
@@ -185,9 +182,7 @@ public class ModelAndMustacheView extends ModelAndView {
 		notNull(partials, "Partials mappings must not be null");
 
 		View view = this.getView();
-		if (view instanceof MustacheView) {
-			// First try to not pollute model object
-			final MustacheView mustacheView = (MustacheView) view;
+		if (view instanceof MustacheView mustacheView) {
 			mustacheView.addAliases(partials);
 		}
 		else {

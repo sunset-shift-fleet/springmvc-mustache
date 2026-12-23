@@ -128,8 +128,7 @@ final class HandlebarsTemplateLoader implements TemplateLoader {
 			return true;
 		}
 
-		if (o instanceof HandlebarsTemplateLoader) {
-			HandlebarsTemplateLoader tl = (HandlebarsTemplateLoader) o;
+		if (o instanceof HandlebarsTemplateLoader tl) {
 			return Objects.equals(loader, tl.loader);
 		}
 

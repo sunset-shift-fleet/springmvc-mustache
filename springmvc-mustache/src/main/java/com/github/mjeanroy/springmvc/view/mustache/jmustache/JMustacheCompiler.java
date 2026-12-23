@@ -95,8 +95,7 @@ public final class JMustacheCompiler extends AbstractMustacheCompiler {
 			return true;
 		}
 
-		if (o instanceof JMustacheCompiler) {
-			JMustacheCompiler c = (JMustacheCompiler) o;
+		if (o instanceof JMustacheCompiler c) {
 			return Objects.equals(compiler, c.compiler) && Objects.equals(templateLoader, c.templateLoader);
 		}
 

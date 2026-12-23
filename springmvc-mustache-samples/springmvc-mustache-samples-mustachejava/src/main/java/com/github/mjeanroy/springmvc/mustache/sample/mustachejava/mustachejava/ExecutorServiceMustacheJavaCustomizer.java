@@ -17,8 +17,8 @@ class ExecutorServiceMustacheJavaCustomizer implements MustacheJavaCustomizer {
 	@Override
 	public void customize(MustacheFactory mustacheFactory) {
 		log.info("Customizing executor service of mustachejava factory");
-		if (mustacheFactory instanceof DefaultMustacheFactory) {
-			((DefaultMustacheFactory) mustacheFactory).setExecutorService(Executors.newSingleThreadExecutor());
+		if (mustacheFactory instanceof DefaultMustacheFactory factory) {
+			factory.setExecutorService(Executors.newSingleThreadExecutor());
 		}
 	}
 }

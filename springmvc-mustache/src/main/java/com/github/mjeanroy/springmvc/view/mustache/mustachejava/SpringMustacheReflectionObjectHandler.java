@@ -47,6 +47,6 @@ class SpringMustacheReflectionObjectHandler extends ReflectionObjectHandler {
 	}
 
 	private boolean isZero(Object object) {
-		return object instanceof Number && ((Number) object).intValue() == 0;
+		return object instanceof Number n && n.intValue() == 0;
 	}
 }

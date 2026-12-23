@@ -74,8 +74,7 @@ final class HandlebarsTemplate extends AbstractMustacheTemplate {
 			return true;
 		}
 
-		if (o instanceof HandlebarsTemplate) {
-			HandlebarsTemplate t = (HandlebarsTemplate) o;
+		if (o instanceof HandlebarsTemplate t) {
 			return Objects.equals(template, t.template);
 		}
 

@@ -74,8 +74,7 @@ final class JMustacheTemplate extends AbstractMustacheTemplate {
 			return true;
 		}
 
-		if (o instanceof JMustacheTemplate) {
-			JMustacheTemplate t = (JMustacheTemplate) o;
+		if (o instanceof JMustacheTemplate t) {
 			return Objects.equals(template, t.template);
 		}
 
