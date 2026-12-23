@@ -73,8 +73,7 @@ final class MustacheJavaTemplate extends AbstractMustacheTemplate {
 			return true;
 		}
 
-		if (o instanceof MustacheJavaTemplate) {
-			MustacheJavaTemplate t = (MustacheJavaTemplate) o;
+		if (o instanceof MustacheJavaTemplate t) {
 			return Objects.equals(mustache, t.mustache);
 		}
 

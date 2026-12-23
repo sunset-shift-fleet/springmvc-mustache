@@ -73,8 +73,7 @@ final class JMustacheTemplateLoader implements TemplateLoader {
 			return true;
 		}
 
-		if (o instanceof JMustacheTemplateLoader) {
-			JMustacheTemplateLoader tl = (JMustacheTemplateLoader) o;
+		if (o instanceof JMustacheTemplateLoader tl) {
 			return Objects.equals(loader, tl.loader);
 		}
 

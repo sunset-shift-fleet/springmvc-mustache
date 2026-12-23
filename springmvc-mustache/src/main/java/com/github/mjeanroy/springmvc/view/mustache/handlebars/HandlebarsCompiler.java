@@ -82,8 +82,7 @@ public final class HandlebarsCompiler extends AbstractMustacheCompiler {
 			return true;
 		}
 
-		if (o instanceof HandlebarsCompiler) {
-			HandlebarsCompiler c = (HandlebarsCompiler) o;
+		if (o instanceof HandlebarsCompiler c) {
 			return Objects.equals(handlebars, c.handlebars) && Objects.equals(templateLoader, c.templateLoader);
 		}
 

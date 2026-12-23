@@ -272,8 +272,7 @@ public final class DefaultTemplateLoader implements MustacheTemplateLoader {
 			return true;
 		}
 
-		if (o instanceof DefaultTemplateLoader) {
-			DefaultTemplateLoader tl = (DefaultTemplateLoader) o;
+		if (o instanceof DefaultTemplateLoader tl) {
 			return Objects.equals(resourceLoader, tl.resourceLoader)
 					&& Objects.equals(prefix, tl.prefix)
 					&& Objects.equals(suffix, tl.suffix)

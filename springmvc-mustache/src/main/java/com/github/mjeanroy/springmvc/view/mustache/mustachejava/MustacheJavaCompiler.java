@@ -77,8 +77,7 @@ public final class MustacheJavaCompiler extends AbstractMustacheCompiler {
 			return true;
 		}
 
-		if (o instanceof MustacheJavaCompiler) {
-			MustacheJavaCompiler c = (MustacheJavaCompiler) o;
+		if (o instanceof MustacheJavaCompiler c) {
 			return Objects.equals(mustacheFactory, c.mustacheFactory) && Objects.equals(templateLoader, c.templateLoader);
 		}
 
