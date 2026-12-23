@@ -76,7 +76,7 @@
 		<project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
 
 		<!-- Java Version -->
-		<!-- Compile with jdk8, but keep compatibility with java 6 -->
+		<!-- Compiled with JDK 17 (class file version 61): requires Java 17+ at runtime -->
 		<java.version>17</java.version>
 		<java.source.version>17</java.source.version>
 		<java.target.version>17</java.target.version>
