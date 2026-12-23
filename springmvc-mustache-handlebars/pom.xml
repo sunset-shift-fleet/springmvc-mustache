@@ -80,7 +80,7 @@
 		<java.version>17</java.version>
 		<java.source.version>17</java.source.version>
 		<java.target.version>17</java.target.version>
-		<java.signature.version>java18</java.signature.version>
+		<java.signature.version>java17</java.signature.version>
 
 		<!-- Plugins -->
 		<maven-clean-plugin.version>3.3.2</maven-clean-plugin.version>

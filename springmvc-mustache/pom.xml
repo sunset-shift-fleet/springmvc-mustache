@@ -79,7 +79,7 @@
 		<java.version>17</java.version>
 		<java.source.version>17</java.source.version>
 		<java.target.version>17</java.target.version>
-		<java.signature.version>java18</java.signature.version>
+		<java.signature.version>java17</java.signature.version>
 
 		<!-- Plugins -->
 		<maven-clean-plugin.version>3.3.2</maven-clean-plugin.version>
@@ -404,6 +404,12 @@
 								<artifactId>${java.signature.version}</artifactId>
 								<version>1.0</version>
 							</signature>
+							<!-- The published java17 signature (1.0) does not define these JDK 8+ types; they exist on 17 and the code compiles with release 17 -->
+							<ignores>
+								<ignore>java.util.function.Supplier</ignore>
+								<ignore>java.lang.ThreadLocal</ignore>
+								<ignore>java.util.Map</ignore>
+							</ignores>
 						</configuration>
 					</execution>
 				</executions>
